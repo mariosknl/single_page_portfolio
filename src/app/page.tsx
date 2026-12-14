@@ -1,4 +1,5 @@
 import { AboutSection } from "@/sections/About";
+import { AccessibilityTestimonialsSection } from "@/sections/AccessibilityTestimonials";
 import { CaseStudySection } from "@/sections/CaseStudy";
 import { ContactSection } from "@/sections/Contact";
 import { Footer } from "@/sections/Footer";
@@ -15,6 +16,7 @@ export default function Home() {
       <HeroSection />
       <ProjectsSection />
       <CaseStudySection />
+      <AccessibilityTestimonialsSection />
       <TapeSection />
       <TestimonialsSection />
       <AboutSection />

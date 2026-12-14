@@ -80,9 +80,6 @@ const criteria = [
 
 const imageBase = "/case-studies/theodosiantenti/images";
 
-const clientFeedbackQuote =
-  "“Your mini-audit made it clear where we could improve accessibility in our Shopify shop. I really appreciated how practical your suggestions were. We were able to make all three changes ourselves.”";
-
 const figures: {
   title: string;
   name: string;
@@ -664,34 +661,6 @@ export default function TheodosiaCaseStudyPage() {
                     </li>
                   </ul>
                 </div>
-              </Card>
-
-              <Card className="px-6 py-8 sm:px-8 md:px-10 md:py-12">
-                <h2
-                  id="client-feedback"
-                  className="font-serif text-2xl md:text-4xl"
-                >
-                  Client feedback
-                </h2>
-                <figure className="mt-6">
-                  <blockquote>
-                    <p className="text-base text-white md:text-lg">
-                      {clientFeedbackQuote}
-                    </p>
-                  </blockquote>
-                  <figcaption className="mt-4 text-base text-white md:text-lg">
-                    Julia,{" "}
-                    <a
-                      href="https://leonito.ch/"
-                      className="font-semibold text-emerald-300 underline decoration-emerald-300/70 underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Leonito.ch
-                      <span className="sr-only"> (opens in a new tab)</span>
-                    </a>
-                  </figcaption>
-                </figure>
               </Card>
 
               <section
